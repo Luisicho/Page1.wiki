@@ -48,7 +48,13 @@ NextJs permite crear páginas y renderizarlas al lado del servidor, cada compone
 Por defecto NodeJS crea componentes en servidor, pero esto no siempre es necesario, por ejemplo, al utilizar un botón dentro de páginas, para este caso existe el label `'use client'` esto permite que el componente se _Pre-renderise_ dentro del servidor para crear un _static shell_ que luego se rellena en el cliente
 
 ### Files
-NextJS crea rutas de paginas en base a las carpetas y archivos que se encuentren dentro de app. [DocRoutes](https://nextjs.org/docs/pages/building-your-application/routing/pages-and-layouts)
+NextJS crea rutas de páginas en base a las carpetas y archivos que se encuentren dentro de app. [DocRoutes](https://nextjs.org/docs/pages/building-your-application/routing/pages-and-layouts)
+
+Con base a el uso de carpetas se puede crear rutas dynamicas y estaticas por ejemplo
+|Ruta ejemplo| Funcion|
+|---|---|
+|||
+|`/dashboard/user` & `/dashboard/analytics`||
 
 ### HMR
 Hot Model Replacement permite remplazar automáticamente los cambios de archivos tsx para la página web
