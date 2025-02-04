@@ -45,5 +45,7 @@ tsconfig.json
 ## NextJs
 NextJs permite crear páginas y renderizarlas al lado del servidor, cada componente que se crea por defecto NextJS lo convierte a un componente de servidos, esto permite realizar cosas como lo anterior mencionado.
 
+Por defecto NodeJS crea componentes en servidor, pero esto no siempre es necesario, por ejemplo, al utilizar un botón dentro de páginas, para este caso existe el label `'use client'`
+
 ### HMR
 Hot Model Replacement permite remplazar automáticamente los cambios de archivos tsx para la página web
