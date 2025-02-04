@@ -36,3 +36,12 @@ tsconfig.json
 | next.config.ts | Permite configurar características de NextJS |
 | .gitignore | Contiene todos los archivos que se ignoran para git|
 | eslint.config.mjs | Permite configurar las opciones de eslint|
+| public| Contiene la información estática de la página, como imágenes o recursos|
+|node_modules| Contiene físicamente los recursos de las dependencias de node|
+|app| Contiene archivos fundamentales para el desarrollo, la página web, fuentes, y aquello que contendrá tu página web|
+|layout.tsx| contiene la configuración utilizada para todas las páginas dentro de tu página|
+|globals.css| Contiene la información global CSS de toda la página|
+
+## NextJs
+### HMR
+Hot Model Replacement permite remplazar automaticamente los cambions de archivos tsx para la pagina web
