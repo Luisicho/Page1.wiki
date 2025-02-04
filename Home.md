@@ -39,7 +39,7 @@ tsconfig.json
 | public| Contiene la información estática de la página, como imágenes o recursos|
 |node_modules| Contiene físicamente los recursos de las dependencias de node|
 |app| Contiene archivos fundamentales para el desarrollo, la página web, fuentes, y aquello que contendrá tu página web|
-|layout.tsx| contiene la configuración utilizada para todas las páginas dentro de tu página|
+|layout.tsx| Contiene la configuración utilizada para todas las páginas dentro de tu página, es el padre de todas las paginas|
 |globals.css| Contiene la información global CSS de toda la página|
 
 ## NextJs
@@ -50,11 +50,11 @@ Por defecto NodeJS crea componentes en servidor, pero esto no siempre es necesar
 ### Files
 NextJS crea rutas de páginas en base a las carpetas y archivos que se encuentren dentro de app. [DocRoutes](https://nextjs.org/docs/pages/building-your-application/routing/pages-and-layouts)
 
-Con base a el uso de carpetas se puede crear rutas dynamicas y estaticas por ejemplo
-|Ruta ejemplo| Funcion|
+Con base a el uso de carpetas se puede crear rutas dinámicas y estáticas, por ejemplo
+|Ruta ejemplo| Tipo de ruta|Función|
 |---|---|
-|||
-|`/dashboard/user` & `/dashboard/analytics`||
+|`/dashboard/user` & `/dashboard/analytics`| Ruta estatica| para generar estas rutas se necesita crear dentro de la carpeta dashboard un par de carpetas únicas, llamadas _user_ y _analytics_ como podemos ver este es el comportamiento de las rutas dentro de NextJS|
+|`/dashboard/user/{idUser}`|Ruta dinamica| Para generar estas rutas dinamicas se necesita de especificar en la carpeta de la ruta los simbolos `['nombre de ruta']` esto a fin de poder hacer referencia de la misma dentro del _page.tsc_ de cualquier archivo, con la funcion *Link* de _next/link_|
 
 ### HMR
 Hot Model Replacement permite remplazar automáticamente los cambios de archivos tsx para la página web
