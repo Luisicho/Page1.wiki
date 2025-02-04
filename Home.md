@@ -52,7 +52,7 @@ NextJS crea rutas de páginas en base a las carpetas y archivos que se encuentre
 
 Con base a el uso de carpetas se puede crear rutas dinámicas y estáticas, por ejemplo
 |Ruta ejemplo| Tipo de ruta|Función|
-|---|---|
+|---|---|---|
 |`/dashboard/user` & `/dashboard/analytics`| Ruta estatica| para generar estas rutas se necesita crear dentro de la carpeta dashboard un par de carpetas únicas, llamadas _user_ y _analytics_ como podemos ver este es el comportamiento de las rutas dentro de NextJS|
 |`/dashboard/user/{idUser}`|Ruta dinamica| Para generar estas rutas dinamicas se necesita de especificar en la carpeta de la ruta los simbolos `['nombre de ruta']` esto a fin de poder hacer referencia de la misma dentro del _page.tsc_ de cualquier archivo, con la funcion *Link* de _next/link_|
 
