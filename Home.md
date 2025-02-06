@@ -59,5 +59,8 @@ Con base a el uso de carpetas se puede crear rutas dinámicas y estáticas, por 
 ### Route Rutes
 Las carpetas de NodeJS utilizar los paréntesis `()` para poder estructurar y organizar las carpetas sin afectar las rutas `(dashboard)`
 
+### Errors
+Puedes crear errores en NextJS creando el archivo `Error.tsx`dentro de las rutas dinamicas o estadicas para especificar un error exclusivo o puedes crear un error general dentro de `app` creando el archivo `global-error.tsx`
+
 ### HMR
 Hot Model Replacement permite remplazar automáticamente los cambios de archivos tsx para la página web
