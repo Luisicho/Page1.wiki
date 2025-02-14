@@ -64,3 +64,12 @@ Puedes crear errores en NextJS creando el archivo `Error.tsx`dentro de las rutas
 
 ### HMR
 Hot Model Replacement permite remplazar automáticamente los cambios de archivos tsx para la página web
+
+### Metadata
+Es una propiedad que manejan los archivos _.tsx_ sirve para configurar los metadatos de una página web
+```
+export const metadata: Metadata{
+   title: "Home",
+   description: "Ejemplo de descripcion"
+}
+```
