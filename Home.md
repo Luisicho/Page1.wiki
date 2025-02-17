@@ -73,3 +73,4 @@ export const metadata: Metadata{
    description: "Ejemplo de descripcion"
 }
 ```
+También funciona con archivos estáticos, estos generan metadatos automáticamente dentro de NodeJS con nombres específicos. [metadata](https://nextjs.org/docs/app/api-reference/file-conventions/metadata)
